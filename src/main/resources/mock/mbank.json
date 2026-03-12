@@ -1,0 +1,34 @@
+{
+  "avatar": null,
+  "photos": null,
+  "pin": "20604200200797",
+  "phone": "996501436697",
+  "surname": "АДАНБАЕВ",
+  "name": "НУРСУЛТАН",
+  "patronymic": "КОЙЧУБАЕВИЧ",
+  "birthday": "2002-04-06",
+  "sex": "MALE",
+  "accounts": [],
+  "email": "email@email.com",
+  "status": "ACTIVE",
+  "role": "BANK_CLIENT",
+  "secret": "Нурсултан",
+  "nationality": "КЫРГЫЗСКАЯ РЕСПУБЛИКА",
+  "address": {
+    "country": "КЫРГЫЗСКАЯ РЕСПУБЛИКА",
+    "city": "МУРДАШ",
+    "street": "КЫЗЫЛ"
+  },
+  "cft_id": "19579241974",
+  "passport_info": {
+    "passport_issue_date": "2020-03-17",
+    "passport_expire_date": null,
+    "passport_provider": null,
+    "passport_number": "ID1660820",
+    "staff": false
+  },
+  "rbs_id": "161369193",
+  "user_id": "8d39cb60-831c-4954-ad78-53ec0833777b",
+  "short_name": "Нурсултан А.",
+  "is_resident": true
+}
